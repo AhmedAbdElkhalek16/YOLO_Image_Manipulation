@@ -1,0 +1,19 @@
+# Virtual Environment
+env1/
+venv/
+
+# Model weights
+models/
+*.pt
+
+# Outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
